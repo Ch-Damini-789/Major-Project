@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Password Auditor</title><link rel="stylesheet" href="../css/style.css"></head>
+<body data-protected="true">
+  <header class="topbar"><a class="brand" href="dashboard.html"><span class="brand-mark">SV</span> SecureVault</a><nav class="nav"><a href="dashboard.html">Dashboard</a><a href="vault.html">Vault</a><a class="active" href="auditor.html">Auditor</a><a href="alerts.html">Alerts</a><button data-logout>Logout</button></nav></header>
+  <main class="page"><section><h1>Password Strength Auditor</h1><p class="lead">Review weak, fair, strong, and excellent passwords.</p></section><section class="grid stats-grid"><article class="stat"><span>Total</span><strong id="statTotal">0</strong></article><article class="stat"><span>Weak</span><strong id="statWeak">0</strong></article><article class="stat"><span>Strong</span><strong id="statStrong">0</strong></article><article class="stat"><span>Alerts</span><strong id="statAlerts">0</strong></article></section><section class="panel"><h2>Audit Results</h2><div class="list" id="auditList"></div></section></main>
+  <script src="../js/api.js"></script><script src="../js/app.js"></script>
+</body>
+</html>

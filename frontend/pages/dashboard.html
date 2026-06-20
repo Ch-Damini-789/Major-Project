@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Dashboard</title><link rel="stylesheet" href="../css/style.css"></head>
+<body data-protected="true">
+  <header class="topbar"><a class="brand" href="dashboard.html"><span class="brand-mark">SV</span> SecureVault</a><nav class="nav"><a class="active" href="dashboard.html">Dashboard</a><a href="vault.html">Vault</a><a href="auditor.html">Auditor</a><a href="alerts.html">Alerts</a><a href="profile.html">Profile</a><button data-logout>Logout</button></nav></header>
+  <main class="page">
+    <section><h1>Welcome, <span data-user-name></span></h1><p class="lead">Your secure password manager overview.</p></section>
+    <section class="grid stats-grid">
+      <article class="stat"><span class="muted">Passwords</span><strong id="statTotal">0</strong></article>
+      <article class="stat"><span class="muted">Weak</span><strong id="statWeak">0</strong></article>
+      <article class="stat"><span class="muted">Strong</span><strong id="statStrong">0</strong></article>
+      <article class="stat"><span class="muted">Alerts</span><strong id="statAlerts">0</strong></article>
+    </section>
+    <section class="panel"><div class="item-top"><h2>Recent Vault Items</h2><a class="btn primary" href="add-password.html">Add Password</a></div><div class="list" id="recentVault"></div></section>
+  </main>
+  <script src="../js/api.js"></script><script src="../js/app.js"></script>
+</body>
+</html>

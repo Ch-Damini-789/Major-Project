@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Profile</title><link rel="stylesheet" href="../css/style.css"></head>
+<body data-protected="true">
+  <header class="topbar"><a class="brand" href="dashboard.html"><span class="brand-mark">SV</span> SecureVault</a><nav class="nav"><a href="dashboard.html">Dashboard</a><a href="settings.html">Settings</a><a class="active" href="profile.html">Profile</a><button data-logout>Logout</button></nav></header>
+  <main class="page two-column grid"><section class="panel"><h1>Profile</h1><form class="form" id="profileForm"><label>Name <input name="name" required></label><label>Email <input type="email" name="email" required></label><p id="profileMessage" class="message success"></p><button class="btn primary" type="submit">Save Profile</button></form></section><aside class="panel"><h2>Account</h2><p><strong data-user-name></strong></p><p class="muted" data-user-email></p></aside></main>
+  <script src="../js/api.js"></script><script src="../js/app.js"></script>
+</body>
+</html>
